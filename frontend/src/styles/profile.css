@@ -1,0 +1,64 @@
+.profile-page{
+  padding:30px;
+}
+
+.profile-header{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:30px;
+}
+
+.profile-form-grid{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:24px;
+}
+
+.profile-card{
+  background:white;
+  border-radius:20px;
+  border:1px solid #e2e8f0;
+  padding:24px;
+}
+
+.profile-form-card{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+}
+
+.profile-form-card label{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.profile-form-card input{
+  padding:14px;
+  border:1px solid #e2e8f0;
+  border-radius:12px;
+}
+
+.profile-progress-card{
+  background:#eef2ff;
+  padding:24px;
+  border-radius:18px;
+  text-align:center;
+}
+
+.profile-progress-card h2{
+  font-size:42px;
+  color:#4f46e5;
+}
+
+@media(max-width:900px){
+
+  .profile-form-grid{
+    grid-template-columns:1fr;
+  }
+
+  .profile-form-card{
+    grid-template-columns:1fr;
+  }
+
+}
